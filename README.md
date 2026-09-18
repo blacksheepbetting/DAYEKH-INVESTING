@@ -1,4 +1,4 @@
-# Harrison Property Group — real estate starter
+# Dayekh Property Group — real estate starter
 
 A plain HTML/CSS/JavaScript website for a real estate investor and landlord. No build system, npm packages, database, login, or payment processing. All listings and business content are samples.
 

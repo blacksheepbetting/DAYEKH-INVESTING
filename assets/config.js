@@ -1,6 +1,6 @@
 // Edit your business details and paste real HTTPS portal URLs here.
 window.SITE = {
-  name: 'Harrison Property Group',
+  name: 'Dayekh Property Group',
   email: '', // Example: hello@yourdomain.com
   phone: '', // Example: +13175551234
   serviceArea: 'Central Indiana',
