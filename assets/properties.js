@@ -1,0 +1,7 @@
+// Add or edit records here. Keep each id unique; it becomes the detail-page URL.
+// All listings are fictional samples. Replace photos with your actual property photos.
+window.PROPERTIES = [
+ {id:'oakwood',type:'sale',featured:true,address:'1427 Oakwood Drive',city:'Indianapolis, IN',price:289900,beds:3,baths:2,sqft:1850,image:'assets/house-1.jpg',alt:'Sample house exterior',description:'A fresh start, thoughtfully finished. This sample single-family home pairs comfortable living spaces with an updated kitchen and room to unwind outdoors.',features:['Updated kitchen','Two full bathrooms','Spacious backyard','Off-street parking']},
+ {id:'meadow',type:'rent',featured:true,address:'6234 Meadow Lane',city:'Lawrence, IN',price:1850,beds:3,baths:2.5,sqft:1675,image:'assets/house-2.jpg',alt:'Sample residential home',description:'An inviting place to settle in. This sample rental offers bright living spaces, practical storage, and a backyard for slow weekends.',features:['Bright living area','Private backyard','Laundry connections','Ask management about lease terms']},
+ {id:'north-park',type:'sale',featured:true,address:'811 North Park Avenue',city:'Indianapolis, IN',price:359000,beds:4,baths:3,sqft:2400,image:'assets/house-3.jpg',alt:'Sample detached home',description:'Space for your next chapter. This sample property combines generous bedrooms with flexible gathering spaces and thoughtful finishes.',features:['Flexible living spaces','Four bedrooms','Updated finishes','Outdoor gathering space']}
+];
