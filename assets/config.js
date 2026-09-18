@@ -3,7 +3,7 @@ window.SITE = {
   name: 'Dayekh Property Group',
   email: '', // Example: hello@yourdomain.com
   phone: '', // Example: +13175551234
-  serviceArea: 'Central Indiana',
+  serviceArea: 'Indiana, Venezuela, and Florida',
   leadEndpoint: '', // Your form provider HTTPS endpoint; empty means demo mode.
   portal: {
     pay: 'https://example.com/resident-portal/pay',
