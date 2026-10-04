@@ -1,8 +1,10 @@
 // Edit your business details and paste real HTTPS portal URLs here.
 window.SITE = {
   name: 'Dayekh Property Group',
-  email: '', // Example: hello@yourdomain.com
-  phone: '', // Example: +13175551234
+  email: 'comercialtripoluscallc@gmail.com',
+  phone: '317-966-8722',
+  contactName: 'Pete',
+  officeHours: '8:00 a.m.–6:00 p.m.',
   serviceArea: 'Indiana, Venezuela, and Florida',
   leadEndpoint: '', // Your form provider HTTPS endpoint; empty means demo mode.
   portal: {

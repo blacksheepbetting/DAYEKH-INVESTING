@@ -609,3 +609,21 @@ footer {
 
 }
 
+
+/* Property galleries and information supplied by management. */
+.header nav { flex-wrap: wrap; }
+.contact-box { min-width: 0; }
+[data-contact] a { overflow-wrap: anywhere; }
+.photo-caption { flex-wrap: wrap; }
+.gallery-section, .payment-info { margin-top: 55px; }
+.photo-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.photo-gallery a { display: block; background: white; border: 1px solid var(--line); text-decoration: none; }
+.photo-gallery img { height: 230px; object-fit: contain; background: #eae8e0; }
+.photo-gallery span { display: block; padding: 10px 14px; font-size: .9rem; }
+.faq-section { max-width: 850px; margin-top: 55px; }
+.faq-section details { padding: 20px 0; border-bottom: 1px solid var(--line); }
+.faq-section summary { cursor: pointer; font-weight: bold; padding-right: 10px; }
+.faq-section details p { margin: 15px 0 0; }
+.faq-section summary:focus-visible { outline: 3px solid #9c6428; outline-offset: 4px; }
+@media(max-width:780px) { .photo-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); } .photo-gallery img { height: 180px; } }
+@media(max-width:480px) { .photo-gallery { grid-template-columns: 1fr; } .photo-gallery img { height: 240px; } }

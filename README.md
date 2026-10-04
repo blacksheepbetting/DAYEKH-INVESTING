@@ -1,6 +1,6 @@
 # Dayekh Property Group — real estate starter
 
-A plain HTML/CSS/JavaScript website for a real estate investor and landlord. No build system, npm packages, database, login, or payment processing. All listings and business content are samples.
+A plain HTML/CSS/JavaScript website for a real estate investor and landlord. No build system, npm packages, database, login, or payment processing. Property listings, photos, contact information, hours, and payment methods were incorporated from the owner-supplied Spanish document on October 4, 2026. Website copy is in English.
 
 ## Preview
 
@@ -20,6 +20,7 @@ Open `index.html` in your browser. Alternatively, from this folder run `python3 
 | `residents.html` | Resident resource descriptions and fallback portal links |
 | `assets/app.js` | Shared display logic, navigation, form submission, portal behavior |
 | `404.html` | Missing-page fallback |
+| `faq.html` | Rental, sale, payment, and office-hour FAQs |
 
 The shared header/footer markup is repeated across HTML pages intentionally to keep this build-free. Update it across pages when changing navigation. `config.js` updates visible brand labels; also replace business names, service area, titles, descriptions, and about copy in HTML before launch. The sample `serviceArea` setting is provided for future use; current marketing copy is edited directly in HTML.
 
@@ -31,7 +32,8 @@ The shared header/footer markup is repeated across HTML pages intentionally to k
 4. Set `featured: true` to include it on the homepage (three featured homes recommended).
 5. Edit `address`, `city`, numeric `price`, `beds`, `baths`, `sqft`, `description`, and the `features` list. For rentals, price means monthly rent.
 6. Set `image: 'assets/maple-house.jpg'` and write an accurate `alt` description.
-7. Its detail link is automatically `property.html?id=maple-house`. No new HTML file is needed.
+7. Add a `gallery` array of `{src, alt}` objects for additional photos. Use `null` for unknown price, beds, baths, or square footage. Use `kind: 'land'` for a land listing.
+8. Its detail link is automatically `property.html?id=maple-house`. No new HTML file is needed.
 
 Remove a record to remove the listing; old detail links display a helpful not-found state. Keep records in your preferred display order. This client-rendered starter is best for a small portfolio; search indexing of individual homes may warrant generated static detail pages later.
 
@@ -74,14 +76,17 @@ References: [Cloudflare static HTML deployment](https://developers.cloudflare.co
 
 ## Before launch
 
-Replace the fictional listings, business copy, and illustrative photos; connect actual contact details and services; update demo notices after checking the integrations. Verify mobile navigation and each real listing. No inquiries are received and no rent payments can be collected until the external services are configured.
+Confirm current availability and the source details noted below; connect resident services and the seller form endpoint. Phone and email links are active. The preview form does not send inquiries, and this website does not process payments.
 
-## Sample image credits
+### Owner details to confirm
 
-These stock photos do not depict the fictional addresses. They are illustrative and must be replaced with actual listing photos before advertising homes.
+- Company relationship: the document names COMERCIAL TRIPOL US CA LLC; the site retains Dayekh Property Group branding and uses the supplied contact details.
+- Inverness: heading says 4 bathrooms, narrative says 3 full + 1 half. The site uses 3.5. Source area figures (280 m² and 3,082 sq ft) conflict; the site uses approximately 3,082 sq ft with a confirmation note.
+- Confirm the spelling of 115 W Chestnuet Street. Typed rent is $1,299; the source flyer shows a different range.
+- Samoa Street has no supplied price or lot dimensions.
+- Office days/time zone, move-in dates, deposits, utilities, pets, and credit requirements are unspecified. FAQ answers refer visitors to Pete for these details.
+- Spanish flyers and the Tripol logo are excluded from the English pages pending branding/price clarification; standalone property photos, the floor plan, and the location image are in the galleries.
 
-- `house-1.jpg`: Gonzz ., [Unsplash source](https://unsplash.com/photos/a-white-building-with-a-lot-of-windows-on-it-ndG1YdTQBOk)
-- `house-2.jpg`: Fotografías inmobiliarias, [Unsplash source](https://unsplash.com/photos/a-white-house-with-a-green-lawn-in-front-of-it-LJhgmYcAVqU)
-- `house-3.jpg`: Mariah Hewines, [Unsplash source](https://unsplash.com/es/fotos/una-casa-de-ladrillo-con-un-arbol-en-el-frente-rsR0510nLRg)
+## Property photographs
 
-Photos are available under the [Unsplash License](https://unsplash.com/license).
+The active website uses the property photos embedded in the owner-supplied Word document, grouped by their surrounding property headings. Original sample stock photos have been removed.
