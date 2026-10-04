@@ -5,6 +5,8 @@ window.SITE = {
   phone: '317-966-8722',
   contactName: 'Pete',
   officeHours: '8:00 a.m.–6:00 p.m.',
+  emergencyMaintenancePhone: '', // Add a real 24/7 emergency number before launch.
+  maintenanceEndpoint: '', // Add a hosted form endpoint when ready.
   serviceArea: 'Indiana, Venezuela, and Florida',
   leadEndpoint: '', // Your form provider HTTPS endpoint; empty means demo mode.
   portal: {
