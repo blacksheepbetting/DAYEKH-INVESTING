@@ -613,6 +613,9 @@ footer {
 /* Property galleries and information supplied by management. */
 .header nav { flex-wrap: wrap; }
 .contact-box { min-width: 0; }
+.landing-copy { max-width: 780px; margin-top: 80px; padding-top: 42px; border-top: 1px solid var(--line); }
+.landing-copy h2 { font-size: clamp(2rem, 3vw, 2.8rem); }
+.landing-copy p { max-width: 700px; }
 [data-contact] a { overflow-wrap: anywhere; }
 .photo-caption { flex-wrap: wrap; }
 .gallery-section, .payment-info { margin-top: 55px; }
