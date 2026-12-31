@@ -3,7 +3,7 @@ window.SITE = {
   name: 'Dayekh Property Group',
   email: 'comercialtripoluscallc@gmail.com',
   phone: '317-966-8722',
-  contactName: 'Pete',
+  contactName: 'Pedro',
   officeHours: '8:00 a.m.–6:00 p.m.',
   emergencyMaintenancePhone: '', // Add a real 24/7 emergency number before launch.
   maintenanceEndpoint: '', // Add a hosted form endpoint when ready.
@@ -16,3 +16,4 @@ window.SITE = {
     contact: 'https://example.com/resident-portal/contact'
   }
 };
+
