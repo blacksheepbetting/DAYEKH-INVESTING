@@ -54,9 +54,9 @@ if (detail) {
         </section>
         <aside class="contact-box"><p class="eyebrow">LET’S TALK ABOUT YOUR NEXT STEP</p>
           <h2>${p.type === 'rent' ? 'Ask about this rental' : 'Ask about this property'}</h2>
-          <p>Contact Pete to confirm availability, details, and a showing.</p>
+          <p>Contact Pedro to confirm availability, details, and a showing.</p>
           ${contactMarkup('Inquiry: ' + p.address)}
-          <p>Office hours: ${escapeHTML(site.officeHours)}<br><small>Confirm office days and time zone with Pete.</small></p>
+          <p>Office hours: ${escapeHTML(site.officeHours)}<br><small>Confirm office days and time zone with Pedro.</small></p>
           <p class="form-note">Prices and property information are supplied by management. Confirm current terms before applying or making an offer.</p>
         </aside>
       </div>
@@ -67,9 +67,9 @@ if (detail) {
   }
 }
 function realHTTPS(value){try{const u = new URL(value);return u.protocol === 'https:' && u.hostname !== 'example.com' && !u.hostname.endsWith('.example.com');}catch{return false;}}
-document.querySelectorAll('[data-portal]').forEach(el => {const url = site.portal[el.dataset.portal];if(realHTTPS(url)){el.href=url;el.target='_blank';el.rel='noopener noreferrer';}else{el.addEventListener('click',e=>{e.preventDefault();const status=document.getElementById('portal-status');status.textContent='Online resident services are not connected yet. Call Pete at ' + site.phone + ' or email ' + site.email + ' for assistance.';status.focus();});}});
+document.querySelectorAll('[data-portal]').forEach(el => {const url = site.portal[el.dataset.portal];if(realHTTPS(url)){el.href=url;el.target='_blank';el.rel='noopener noreferrer';}else{el.addEventListener('click',e=>{e.preventDefault();const status=document.getElementById('portal-status');status.textContent='Online resident services are not connected yet. Call Pedro at ' + site.phone + ' or email ' + site.email + ' for assistance.';status.focus();});}});
 const form = document.getElementById('lead-form');
-if(form){const live = realHTTPS(site.leadEndpoint);const submit = form.querySelector('button');if(live){document.getElementById('form-mode').textContent='Your information will be sent to our inquiry service so we can follow up.';submit.textContent='Send property inquiry';}form.addEventListener('submit',async e=>{e.preventDefault();const status=document.getElementById('form-status');if(!live){status.textContent='Preview complete. Nothing was sent or saved. Please call Pete at 317-966-8722 or email comercialtripoluscallc@gmail.com to submit your inquiry.';status.focus();return;}submit.disabled=true;status.textContent='Sending your inquiry…';try{const response=await fetch(site.leadEndpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!response.ok)throw new Error('Request failed');status.textContent='Thank you. Your inquiry was sent successfully.';form.reset();}catch{status.textContent='We couldn’t send your inquiry. Your entries are still here. Please try again or contact management directly.';}finally{submit.disabled=false;status.focus();}});}
+if(form){const live = realHTTPS(site.leadEndpoint);const submit = form.querySelector('button');if(live){document.getElementById('form-mode').textContent='Your information will be sent to our inquiry service so we can follow up.';submit.textContent='Send property inquiry';}form.addEventListener('submit',async e=>{e.preventDefault();const status=document.getElementById('form-status');if(!live){status.textContent='Preview complete. Nothing was sent or saved. Please call Pedro at 317-966-8722 or email comercialtripoluscallc@gmail.com to submit your inquiry.';status.focus();return;}submit.disabled=true;status.textContent='Sending your inquiry…';try{const response=await fetch(site.leadEndpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!response.ok)throw new Error('Request failed');status.textContent='Thank you. Your inquiry was sent successfully.';form.reset();}catch{status.textContent='We couldn’t send your inquiry. Your entries are still here. Please try again or contact management directly.';}finally{submit.disabled=false;status.focus();}});}
 const emergency = document.getElementById('emergency-contact');
 if (emergency && /^[+\d\s().-]+$/.test(site.emergencyMaintenancePhone || '')) {
   const phone = site.emergencyMaintenancePhone.replace(/[^+\d]/g,'');
@@ -86,10 +86,11 @@ if (maintenanceForm) {
   maintenanceForm.addEventListener('submit', async e => {
     e.preventDefault();
     const status = document.getElementById('maintenance-status');
-    if (!live) { status.textContent = 'Preview complete. Nothing was sent or saved. Call Pete at 317-966-8722 for help, or connect a maintenance service in assets/config.js.'; status.focus(); return; }
+    if (!live) { status.textContent = 'Preview complete. Nothing was sent or saved. Call Pedro at 317-966-8722 for help, or connect a maintenance service in assets/config.js.'; status.focus(); return; }
     submit.disabled = true; status.textContent = 'Sending your request…';
     try { const response = await fetch(site.maintenanceEndpoint, {method:'POST', body:new FormData(maintenanceForm), headers:{Accept:'application/json'}}); if (!response.ok) throw new Error('Request failed'); status.textContent = 'Your maintenance request was sent. Management will follow up using the contact information provided.'; maintenanceForm.reset(); }
-    catch { status.textContent = 'We couldn’t send the request. Your entries are still here. Please call Pete directly.'; }
+    catch { status.textContent = 'We couldn’t send the request. Your entries are still here. Please call Pedro directly.'; }
     finally { submit.disabled = false; status.focus(); }
   });
 }
+
