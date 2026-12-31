@@ -22,7 +22,7 @@ window.PROPERTIES = [
       "Attached garage",
       "Outdoor patio"
     ],
-    "notes": "Bathroom count and approximately 3,082 sq ft are based on the detailed listing description. Please confirm these measurements and details with Pete.",
+    "notes": "Bathroom count and approximately 3,082 sq ft are based on the detailed listing description. Please confirm these measurements and details with Pedro.",
     "terms": "An application and screening process are required. Leasing requirements apply. Income and rental history verification will be requested, and legally permitted checks may be performed. A security deposit and initial rent are required before occupancy. Equal Housing Opportunity.",
     "image": "assets/properties/inverness-01.jpg",
     "alt": "1258 Inverness Drive \u2014 property exterior",
@@ -162,7 +162,7 @@ window.PROPERTIES = [
     "beds": 3,
     "baths": 3,
     "sqft": null,
-    "description": "A rental opportunity in Crawfordsville with three bedrooms, three bathrooms, comfortable living spaces, and a practical layout. Contact Pete to ask about availability or schedule a visit.",
+    "description": "A rental opportunity in Crawfordsville with three bedrooms, three bathrooms, comfortable living spaces, and a practical layout. Contact Pedro to ask about availability or schedule a visit.",
     "features": [
       "Three bedrooms",
       "Three bathrooms",
@@ -233,9 +233,9 @@ window.PROPERTIES = [
     "beds": null,
     "baths": null,
     "sqft": null,
-    "description": "A home for rent in Crawfordsville at $1,299 per month. Contact Pete for the bedroom and bathroom count, lease terms, availability, and a showing.",
+    "description": "A home for rent in Crawfordsville at $1,299 per month. Contact Pedro for the bedroom and bathroom count, lease terms, availability, and a showing.",
     "features": [],
-    "notes": "Please confirm the street spelling and exact address with Pete before visiting.",
+    "notes": "Please confirm the street spelling and exact address with Pedro before visiting.",
     "image": "assets/properties/chestnuet-01.jpg",
     "alt": "115 W Chestnuet Street \u2014 property exterior",
     "gallery": [
@@ -256,7 +256,7 @@ window.PROPERTIES = [
     "beds": null,
     "baths": null,
     "sqft": null,
-    "description": "A residential lot offered for sale in Indianapolis. Contact Pete for the asking price, lot dimensions, property taxes, and details about permitted uses and utilities.",
+    "description": "A residential lot offered for sale in Indianapolis. Contact Pedro for the asking price, lot dimensions, property taxes, and details about permitted uses and utilities.",
     "features": [
       "Land for sale",
       "Indianapolis location"
@@ -284,7 +284,7 @@ window.PROPERTIES = [
     "beds": 3,
     "baths": 2,
     "sqft": null,
-    "description": "A three-bedroom, two-bathroom home for sale in Indianapolis, offered at $245,999. Browse the supplied exterior and interior photos, then contact Pete to confirm availability and schedule a showing.",
+    "description": "A three-bedroom, two-bathroom home for sale in Indianapolis, offered at $245,999. Browse the supplied exterior and interior photos, then contact Pedro to confirm availability and schedule a showing.",
     "features": [
       "Three bedrooms",
       "Two bathrooms"
@@ -335,3 +335,4 @@ window.PROPERTIES = [
     ]
   }
 ];
+
